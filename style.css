@@ -191,13 +191,17 @@ footer a:hover {
 
     header nav {
         padding: 12px 10px;
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 10px;
-    }
+    }   
 
     header nav table {
         width: 100%;
+    }
+
+    header nav td a {
+        display: inline-block;
+        width: 30%;
+        margin: 5px 0;
+        text-align: center;
     }
 
     header nav td {
@@ -206,12 +210,6 @@ footer a:hover {
 
     header nav h2 {
         font-size: 22px;
-    }
-
-    header nav a {
-        font-size: 15px;
-        margin: 0;
-        text-align: center
     }
 
     header nav span {
