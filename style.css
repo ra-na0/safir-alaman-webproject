@@ -198,21 +198,17 @@ footer a:hover {
     }
 
    header nav td.text-left {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 8px 4px;
-        text-align: center;
-    }
+    text-align: center;
+    line-height: 2.5;
+}
 
-    header nav td.text-left a {
-        display: block;
-        width: 100%;
-        box-sizing: border-box;
-        margin: 0;
-        padding: 4px 1px;
-        text-align: center;
-        white-space: nowrap;
-    }
+header nav td.text-left a {
+    display: inline-block;
+    width: auto;
+    margin: 4px 5px;
+    white-space: nowrap;
+    font-size: 16px;
+}
 
     header nav td {
         padding: 8px 5px;
