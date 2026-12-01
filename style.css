@@ -211,8 +211,6 @@ footer a:hover {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 10px;
-        width: calc(100% / 3);
-        flex-shrink: 0;
     }
 
     header nav span {
