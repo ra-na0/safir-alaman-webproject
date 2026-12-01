@@ -171,10 +171,6 @@ footer a:hover {
 
 /* ريسبونسف ديزاين لشاشة الايباد */
 @media screen and (max-width: 1025px) {
-        * {
-        box-sizing: border-box;
-    }
-
     html, body {
         margin: 0;
         width: 100%;
