@@ -204,6 +204,12 @@ footer a:hover {
         text-align: center;
     }
 
+    header nav td.nav-links {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
     header nav td {
         padding: 8px 5px;
     }
