@@ -208,6 +208,9 @@ footer a:hover {
     header nav a {
         font-size: 15px;
         margin: 15px 15px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
     }
 
     header nav span {
