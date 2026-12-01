@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سفير الأمان - لوحة التحكم</title>
+<link rel="stylesheet" href="css/style.css">
+
+<script src="javaScript/session.js"></script>
+
+<script>
+
+    const currentSession = window.SafeSession.requireSession();
+
+    if (currentSession){
+        document.documentElement.classList.add("session-valid");
+    }
+</script>
+
+<style>
+
+/*اخفاء الداشبورد حتى يتم التحقق من السيشن*/
+body {
+    visibility: hidden;
+}
+
+html.session-valid body {
+    visibility: visible;
+}
+
+.dashboard {
+width: 90%;
+max-width: 1200px;
+margin: 25px auto;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 25px;
+}
+
+.card {
+background-color: #ffffff;
+padding: 25px;
+border-radius: 18px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+text-align: center;
+}
+
+.card-title {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 12px;
+}
+
+.card-title img {
+background-color: #f1f5ff;
+padding: 12px;
+border-radius: 12px;
+}
+
+.card p {
+font-size: 34px;
+font-weight: bold;
+color: #07226e;
+margin-top: 10px;
+}
+
+.actions {
+grid-column: span 3;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
+margin-top: 10px;
+}
+
+.action-item {
+background-color: #ffffff;
+padding: 20px;
+border-radius: 18px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+}
+
+.action-item a {
+font-size: 20px;
+color: #07226e;
+text-decoration: none;
+font-weight: bold;
+}
+
+.action-item img {
+background-color: #f1f5ff;
+padding: 10px;
+border-radius: 12px;
+}
+
+.course {
+grid-column: span 3;
+background-color: #ffffff;
+padding: 25px;
+border-radius: 18px;
+box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+margin-top: 10px;
+}
+
+.course h3 {
+font-size: 22px;
+color: #07226e;
+margin-bottom: 20px;
+}
+
+.course-progress {
+margin-bottom: 18px;
+}
+
+.progress {
+background-color: #dbeafe;
+height: 14px;
+border-radius: 10px;
+overflow: hidden;
+}
+
+.fill {
+background-color: #07226e;
+height: 100%;
+border-radius: 10px;
+}
+
+.dashboard-heading {
+    width: 90%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+@media screen and (max-width: 1024px){
+.dashboard {
+    width: 95%;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.card {
+    padding: 8px 12px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    min-height: 75px;
+}
+
+.card-title {
+    flex-direction: row;
+    gap: 8px;
+}
+
+.card-title img {
+    height: 28px;
+    width: 28px;
+    padding: 6px;
+}
+
+.card-title h3 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.card p {
+    font-size: 24px;
+    margin: 0;
+}
+
+.card:last-of-type {
+    grid-column: span 2;
+}
+
+.actions {
+    grid-column: span 2;
+    gap: 15px;
+}
+
+.course {
+    grid-column: span 2;
+}
+
+.action-item a {
+    font-size: 17px;
+}
+
+.dashboard-heading {
+    width: 95%;
+}
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+    <nav>
+        <table>
+            <tr>
+                <td class="text-right">
+                    <img src="images/logo.png" width="70" alt="شعار سفير الأمان">
+                    <h2>سفير الأمان</h2>
+                </td>
+                <td class="text-left">
+                    <a href="index.html">الرئيسية</a> &nbsp;|&nbsp;
+                    <a href="emergency.html">الحالات الطارئة</a> &nbsp;|&nbsp;
+                    <a href="courses.html">الدورات التدريبية</a> &nbsp;|&nbsp;
+                    <a href="consultations.html">الإستشارات</a> &nbsp;|&nbsp;
+                    &nbsp;|&nbsp;
+                    <div id="privateHeader" style="display:inline-block;"></div>
+                </td>
+            </tr>
+        </table>
+    </nav>
+</header>
+
+<script src="javaScript/header.js"></script>
+
+<hr>
+<main>
+    <h1 class="page-title" style="display:none;">سفير الأمان</h1>
+    <h2 class="dashboard-heading">لوحة التحكم</h2>
+    <div class="dashboard">
+
+        <div class="card">
+            <div class="card-title">
+                <img src="images/hat.png" height="40" alt="أيقونة الدورات المكتملة">
+                <h3>الدورات التدريبية المكتملة</h3>
+            </div>
+            <p>5</p>
+        </div>
+
+        <div class="card">
+            <div class="card-title">
+                <img src="images/headphones.png" height="40" alt="أيقونة الإستشارات النشطة">
+                <h3>الإستشارات النشطة</h3>
+            </div>
+            <p>2</p>
+        </div>
+
+        <div class="card">
+            <div class="card-title">
+                <img src="images/medal.png" height="40" alt="أيقونة مستوى الوعي">
+                <h3>مستوى الوعي الأمني</h3>
+            </div>
+            <p>7/10</p>
+        </div>
+
+        <div class="course">
+            <h3>الدورات التدريبية المسجلة</h3>
+            
+            <div class="course-progress">
+                <span>أساسيات الأمن السيبراني - 10% مكتمل</span>
+                <div class="progress"><div class="fill" style="width:10%;"></div></div>
+            </div>
+
+            <div class="course-progress">
+                <span>التصفح الآمن على الانترنت - 25% مكتمل</span>
+                <div class="progress"><div class="fill" style="width:25%;"></div></div>
+            </div>
+
+            <div class="course-progress">
+                <span>الهندسة الأجتماعية والتصيد الاحتيالي - 55% مكتمل</span>
+                <div class="progress"><div class="fill" style="width:55%;"></div></div>
+            </div>
+
+            <div class="course-progress">
+                <span> مقدمة في التشفير - 90% مكتمل</span>
+                <div class="progress"><div class="fill" style="width:90%;"></div></div>
+            </div>
+        </div>
+
+        <div class="actions">
+
+            <div class="action-item">
+                <a href="newConsult.html">طلب إستشارة جديدة</a>
+                <img src="images/paper.png" height="40" alt="أيقونة إستشارة جديدة">
+            </div>
+
+            <div class="action-item">
+                <a href="profile.html">ملفك الشخصي</a>
+                <img src="images/person.png" height="40" alt="أيقونة الملف الشخصي">
+            </div>
+        </div>
+    </div>
+</main>
+<hr>
+<footer>
+    <table>
+        <tr>
+            <td class="text-center" style="width: 33%;">
+                <h3>لماذا سفير الأمان؟</h3>
+                <p>منصة توفر لك الحماية والمعرفة من قبل مختصين في مجال الأمن السيبراني والجرائم الإلكترونية</p>
+            </td>
+            <td class="text-center" style="width: 33%;">
+                <h3>تواصل مع الدعم</h3>
+                <a href="support.html">من هنا</a>
+            </td>
+
+            <td class="text-center" style="width: 33%;">
+                <h3>حساباتنا</h3>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/linkedin.png" width="30" height="30" alt="أيقونةلينكد ان">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/x.png" width="30" height="30" alt="أيقونة منصة اكس">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/insta.png" width="30" height="30" alt="أيقونة انستغرام">
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p class="text-center">سفير الأمان. جميع الحقوق محفوظة 2026 &copy;</p>
+</footer>
+</body>
+</html>

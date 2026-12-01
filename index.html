@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سفير الأمان - الصفحة الرئيسية</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .hero-banner {
+            background-color: #ebf3fa;
+            border-radius: 15px;
+            margin: 0 auto 25px auto;
+            width: 90%;
+            max-width: 950px;
+        }
+
+        .hero-banner td {
+            padding: 30px;
+        }
+
+       
+        .hero-title {
+            font-size: 38px;
+            color: #1e293b;
+            margin: 0 0 10px 0;
+            font-weight: bold;
+            display: inline-block;
+            opacity: 0; 
+            transform: translateY(20px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* حركة إنسيابية ونطاطة */
+        }
+
+        
+        .hero-title.animate-in {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .hero-subtitle {
+            font-size: 18px;
+            color: #334155;
+            margin: 0;
+            opacity: 0;
+            transition: opacity 1s ease 0.4s; 
+        }
+
+        .hero-subtitle.animate-in {
+            opacity: 1;
+        }
+
+        
+        .services-table {
+            width: 90%;
+            max-width: 950px;
+            margin: 0 auto 30px auto;
+            border-collapse: separate;
+            border-spacing: 15px 0;
+        }
+
+        .card-box {
+            border-radius: 12px;
+            padding: 12px 10px;
+            vertical-align: middle;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            transition: 0.2s;
+        }
+
+        .card-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-emergency {
+            background-color: #fce8e8;
+            border: 1px solid #f87171;
+        }
+
+        .card-courses {
+            background-color: #fffbeb;
+            border: 1px solid #fcd34d;
+        }
+
+        .card-consultation {
+            background-color: #e0f2fe;
+            border: 1px solid #7dd3fc;
+        }
+
+        .card-title {
+            font-size: 22px;
+            font-weight: bold;
+            color: #0f172a;
+            margin: 0 0 10px 0;
+        }
+
+        .card-desc {
+            font-size: 14px;
+            color: #475569;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .about-table {
+            width: 90%;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .features-row td {
+            font-size: 15px;
+            color: #1e293b;
+            font-weight: 500;
+            padding-top: 25px;
+        }
+
+        .features-row img {
+            vertical-align: middle;
+            margin-left: 10px;
+        }
+
+        .service-entity {
+            width: 100%;
+            border: 0;
+        }
+
+        .table-noborder {
+            border: 0;
+        }
+
+        @media screen and (max-width: 1024px){
+            .hero-banner{
+                width: 94%;
+            }
+
+            .hero-banner td{
+                padding: 20px;
+            }
+
+            .hero-title {
+                font-size: 32px;
+            }
+
+            .hero-subtitle{
+                font-size: 16px;
+            }
+
+            .services-table{
+                width: 96%;
+                border-spacing: 8px 0;
+            }
+
+            .card-title{
+                font-size: 18px;
+            }
+
+            .card-desc{
+                font-size: 13px;
+            }
+
+            .card-box img{
+                max-width: 51px;
+            }
+
+            .features-row img{
+                width: 35px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <table>
+            <tr>
+                <td class="text-right">
+                    <img src="images/logo.png" width="70" alt="شعار سفير الأمان">
+                    <h2>سفير الأمان</h2>
+                </td>
+                <td class="text-left">
+                    <a href="index.html">الرئيسية</a> &nbsp;|&nbsp;
+                    <a href="emergency.html">الحالات الطارئة</a> &nbsp;|&nbsp;
+                    <a href="courses.html">الدورات التدريبية</a> &nbsp;|&nbsp;
+                    <a href="consultations.html">الإستشارات</a> &nbsp;|&nbsp;
+                    &nbsp;|&nbsp;
+                    <div id="publicHeader" style="display:inline-block;"></div>
+                </td>
+            </tr>
+        </table>
+    </nav>
+</header>
+<script src="javaScript/session.js"></script>
+<script src="javaScript/header.js"></script>
+<hr>
+
+<main>
+    <div>
+        <table class="hero-banner table-noborder">
+            <tr>
+                <td class="text-right" style="width: 70%;">
+
+                    <h1 class="hero-title" id="animatedTitle">سفير الأمان</h1>
+                    <p class="hero-subtitle" id="animatedSubtitle">معاً نحو مجتمع رقمي أكثر أماناً</p>
+                </td>
+                <td class="text-center" style="width: 30%;">
+                    <img src="images/homelogo.png" alt="رمز قفل الأمان" width="250">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div>
+        <table class="services-table table-noborder">
+            <tr>
+                <td class="card-box card-emergency" style="width: 33%;">
+                    <a href="emergency.html" style="text-decoration: none; color: inherit; display: block;">
+                        <table class="service-entity">
+                            <tr>
+                                <td class="text-right valign-top">
+                                    <h2 class="card-title">حالات طارئة</h2>
+                                    <p class="card-desc">احصل على مساعدة فورية والإرشادات اللازمة</p>
+                                </td>
+                                <td class="text-left valign-middle" style="width: 20px;">
+                                    <img src="images/emergency.png" alt="أيقونة حالات طارئة" width="60">
+                                </td>
+                            </tr>
+                        </table>
+                    </a>
+                </td>
+
+                <td class="card-box card-courses" style="width: 33%;">
+                    <table class="service-entity">
+                        <tr>
+                            <td class="text-right valign-top">
+                                <h2 class="card-title">الدورات التدريبية</h2>
+                                <p class="card-desc">تعلم مهارات الحماية الرقمية ورفع مستوى الوعي الأمني</p>
+                            </td>
+                            <td class="text-left valign-middle" style="width: 20px;">
+                                <img src="images/courses.png" alt="أيقونة الدورات" width="60">
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+
+                <td class="card-box card-consultation" style="width: 33%;">
+                    <table class="service-entity">
+                        <tr>
+                            <td class="text-right valign-top">
+                                <h2 class="card-title">طلب استشارة</h2>
+                                <p class="card-desc">احصل على استشارة من خبراء الأمن السيبراني</p>
+                            </td>
+                            <td class="text-left valign-middle" style="width: 20px;">
+                                <img src="images/cons.png" alt="أيقونة طلب استشارة" width="60">
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div>
+        <table>
+            <tr class="features-row text-center">
+                <td><div style="display: flex; align-items: center; gap: 10px; justify-content: center;">
+                    <img src="images/light.png" alt="شكل مصباح" width="40">وعي</div></td>
+                <td><div style="display: flex; align-items: center; gap: 10px; justify-content: center;">
+                    <img src="images/shield.png" alt="شكل درع" width="40">حماية</div></td>
+                <td><div style="display: flex; align-items: center; gap: 10px; justify-content: center;">
+                    <img src="images/response.png" alt="شكل استجابه" width="40">استجابة</div></td>
+                <td><div style="display: flex; align-items: center; gap: 10px; justify-content: center;">
+                    <img src="images/lock.png" alt="شكل قفل" width="40">مستقبل آمن</div></td>
+            </tr>
+        </table>
+    </div>
+</main>
+
+<hr>
+<footer>
+    <table>
+        <tr>
+            <td class="text-center" style="width: 33%;">
+                <h3>لماذا سفير الأمان؟</h3>
+                <p>منصة توفر لك الحماية والمعرفة من قبل مختصين في مجال الأمن السيبراني والجرائم الإلكترونية</p>
+            </td>
+            <td class="text-center" style="width: 33%;">
+                <h3>تواصل مع الدعم</h3>
+                <a href="support.html">من هنا</a>
+            </td>
+
+            <td class="text-center" style="width: 33%;">
+                <h3>حساباتنا</h3>
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/linkedin.png" width="30" height="30" alt="أيقونة لينكد ان">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/x.png" width="30" height="30" alt="أيقونة منصة اكس">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/insta.png" width="30" height="30" alt="أيقونة انستغرام">
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p class="text-center">سفير الأمان. جميع الحقوق محفوظة 2026 &copy;</p>
+</footer>
+
+<script>
+    window.addEventListener('DOMContentLoaded', () => {
+        const title = document.getElementById('animatedTitle');
+        const subtitle = document.getElementById('animatedSubtitle');
+        
+        setTimeout(() => {
+            if (title) title.classList.add('animate-in');
+            if (subtitle) subtitle.classList.add('animate-in');
+        }, 100);
+    });
+</script>
+</body>
+</html>

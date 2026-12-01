@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name ="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>سفير الأمان - تسجيل الدخول</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+
+.login-section {
+    padding: 35px 15px;
+    text-align: center;
+}
+
+.login-section h1 {
+    color: #07226e;
+    margin-bottom: 25px;
+}
+
+.login-form {
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    text-align: right;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #07226e;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1024px){
+    .login-section {
+        padding: 25px 15px;
+    }
+
+    .login-form {
+        max-width: 400px;
+        padding: 20px;
+    }
+}
+
+    </style>
+
+</head>
+<body>
+    <header>
+        <nav>
+            <table>
+                <tr>
+                    <td class="text-right">
+                        <img src="images/logo.png" width="70" alt="شعار سفير الأمان">
+                        <h2>سفير الأمان</h2>
+                    </td>
+                    <td class="text-left">
+                        <a href="index.html">الرئيسية</a> &nbsp;|&nbsp;
+                        <a href="emergency.html">الحالات الطارئة</a> &nbsp;|&nbsp;
+                        <a href="courses.html">الدورات التدريبية</a> &nbsp;|&nbsp;
+                        <a href="consultations.html">الإستشارات</a> &nbsp;|&nbsp;
+                        <a href="signup.html">إنشاء حساب جديد</a>
+                    </td>
+                </tr>
+            </table>
+        </nav>
+</header>
+<script src="javaScript/session.js"></script>
+<script src="javaScript/header.js"></script>
+
+<hr>
+
+<main>
+    <h1 class="page-title" style="display:none;">سفير الأمان</h1>
+    <section class="login-section">
+        <h2>تسجيل الدخول</h2>
+        <form id="loginForm" class="login-form">
+            <label for="email">البريد الإلكتروني</label><br>
+            <input type="email" id="email" name="email" required placeholder="name@example.com" maxlength="254" minlength="3" autocomplete="username" pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}">
+            <br><br>
+
+            <label for="password">كلمة المرور</label><br>
+            <input type="password" id="password" name="password" required placeholder="أدخل كلمة المرور" minlength="8" maxlength="64" pattern="[A-Za-z0-9!@#$%^&amp;*()_+\-=\[\]{}.,?]{8,64}">
+            <br><br>
+
+            <p id="errorMsg" style="color:red;"></p>
+
+            <button type="submit">تسجيل الدخول</button>
+        </form>
+    </section>
+</main>
+
+<hr>
+
+<footer>
+    <table>
+        <tr>
+            <td class="text-center" style="width: 33%;">
+                <h3>لماذا سفير الأمان؟</h3>
+                <p>منصة توفر لك الحماية والمعرفة من قبل مختصين في مجال الأمن السيبراني والجرائم الإلكترونية</p>
+            </td>
+            <td class="text-center" style="width: 33%;">
+                <h3>تواصل مع الدعم</h3>
+                <a href="support.html">من هنا</a>
+            </td>
+
+            <td class="text-center" style="width: 33%;">
+                <h3>حساباتنا</h3>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/linkedin.png" width="30" height="30" alt="أيقونةلينكد ان">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/x.png" width="30" height="30" alt="أيقونة منصة اكس">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/insta.png" width="30" height="30" alt="أيقونة انستغرام">
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p class="text-center">سفير الأمان. جميع الحقوق محفوظة 2026 &copy;</p>
+</footer>
+<script>
+    const loginForm = document.getElementById("loginForm");
+    const errorMsg = document.getElementById("errorMsg");
+
+    const emailInput = document.getElementById("email");
+    const passwordInput = document.getElementById("password");
+
+    loginForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        errorMsg.textContent = "";
+
+        let email = emailInput.value.trim();
+        let password = passwordInput.value;
+
+        if (!email || !password) {
+            errorMsg.textContent = "الرجاء تعبئة جميع الحقول.";
+            return;
+        }
+
+        const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+        if (!emailRegex.test(email) || email.length > 254) {
+            errorMsg.textContent = "صيغة البريد الإلكتروني غير صحيحة.";
+            return;
+        }
+
+        if (password.length < 8 || password.length > 64){
+            errorMsg.textContent= "يجب أن تكون كلمة المرور بين 8 و64 حرفًا";
+            return;
+        }
+
+        if (/[\u0000-\u001F\u007F]/.test(email + password)){
+            errorMsg.textContent= "تحتوي المدخلات على رموز غير مسموح بها";
+            return;
+        }
+
+        const dangerousPattern = /('|";|--|<|>|script|OR\s+1=1|SELECT|INSERT|UPDATE|DELETE|DROP|UNION)/i;
+        if (dangerousPattern.test(email) || dangerousPattern.test(password)) {
+            errorMsg.textContent = "تم رصد مدخلات غير آمنة، الرجاء إدخال بيانات صحيحة.";
+            return;
+        }
+
+        email = sanitizeInput(email);
+        password = sanitizeInput(password);
+
+        if (email === "test@example.com" && password === "2026Abc!") {
+            if (!window.SafeSession){
+                errorMsg.textContent="تعذر تشغيل نظام الجلسات";
+                return;
+            }
+
+            window.SafeSession.createSession(email);
+            window.location.href = "dashboard.html";
+
+        } else {
+            errorMsg.textContent = "بيانات الدخول غير صحيحة.";
+        }
+    });
+
+    function sanitizeInput(value) {
+        return value
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+    }
+
+    const params = new URLSearchParams(window.location.search);
+
+    if (params.get("expired") === "1"){
+        errorMsg.textContent = "انتهت صلاحية الجلسة, يرجى تسجيل الدخول مرة أخرى";
+    } else if (params.get("logout") === "1"){
+        errorMsg.textContent = "تم تسجيل الخروج بنجاح";
+    }
+</script>
+</body>
+</html>

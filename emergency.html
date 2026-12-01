@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+    <title>سفير الأمان - الحالات الطارئة</title>
+    <link rel="stylesheet" href="css/style.css">
+<style>
+main {
+    background-color: #eef6ff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+main details {
+    background-color: #eef6ff;
+    border: 1px solid #bae6fd;
+    border-radius: 12px;
+    padding: 12px;
+    margin: 15px auto;
+    width: 70%;
+    max-width: 900px;
+}
+
+main summary {
+    color: #0e7490;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1024px){
+    main details{
+        width: 90%;
+        padding: 15px;
+    }
+
+    main summary {
+        font-size: 21px;
+    }
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+<nav>
+    <table>
+        <tr>
+            <td class="text-right">
+                <img src="images/logo.png" width="70" alt="شعار سفير الأمان">
+                <h2>سفير الأمان</h2>
+            </td>
+
+            <td class="text-left">
+                <a href="index.html">الرئيسية</a> &nbsp;|&nbsp;
+                <a href="emergency.html">الحالات الطارئة</a> &nbsp;|&nbsp;
+                <a href="courses.html">الدورات التدريبية</a> &nbsp;|&nbsp;
+                <a href="consultations.html">الإستشارات</a> &nbsp;|&nbsp;
+                &nbsp;|&nbsp;
+                <div id="publicHeader" style="display:inline-block;"></div>
+            </td>
+        </tr>
+    </table>
+</nav>
+</header>
+<script src="javaScript/session.js"></script>
+<script src="javaScript/header.js"></script>
+<hr>
+
+<main>
+    <h1 class="page-title" style="display:none;">سفير الأمان</h1>
+    <section>
+    <h2>اضغط هنا لاختيار الحالة وبدء إجراءات السلامة</h2>
+
+        <details ontoggle="myNotice(this)">
+            <summary>اختراق الحسابات</summary>
+            <ol>
+                <li><strong>استعادة السيطرة:</strong> محاولة تسجيل الدخول فوراً واستخدام خيار "نسيت كلمة المرور" لاسترجاع الحساب.</li>
+                <li><strong>تغيير بيانات الدخول:</strong> تعيين كلمة مرور جديدة وقوية ومختلفة عن الحسابات الأخرى.</li>
+                <li><strong>تأمين الحساب:</strong> تفعيل ميزة التحقق بخطوتين (2FA) وإنهاء جميع الجلسات النشطة من الأجهزة الأُخرى.</li>
+                <li><strong>التواصل والدعم:</strong> التواصل مع دعم المنصة في حال تعذر الوصول، وتنبيه الأقارب بعدم التجاوب مع أي رسائل مشبوهة.</li>
+            </ol>
+            <p class="case-image"><img src="images/hacking.jpeg" width="500" alt="شكل اختراق"></p>
+        </details>
+
+        <details ontoggle="myNotice(this)">
+            <summary>تسريب البيانات البنكية</summary>
+            <ol>
+                <li><strong>تجميد الحساب/البطاقة:</strong> إيقاف البطاقة أو تجميد الحساب فوراً عبر تطبيق البنك أو الاتصال بالهاتف المصرفي.</li>
+                <li><strong>مراجعة العمليات:</strong> فحص كشف الحساب لتحديد أي معاملات غير مصرح بها.</li>
+                <li><strong>تقديم بلاغ:</strong> رفع طلب اعتراض (Dispute) للبنك وإبلاغ الجهات الأمنية/الرقابية المختصة فوراً.</li>
+                <li><strong>تحديث البيانات:</strong> تغيير كلمة السر الخاصة بالتطبيق المصرفي والرمز السرّي للبطاقات.</li>
+            </ol>
+            <p class="case-image"><img src="images/banking.jpeg"  width="500" alt="شكل بطاقة بنكية"></p>
+        </details>
+
+        <details ontoggle="myNotice(this)">
+            <summary>الابتزاز الرقمي</summary>
+            <ol>
+                <li><strong>التوقف عن التجاوب:</strong> عدم التواصل مع المبتز نهائياً وعدم الرضوخ لأي طلبات مادية أو غيرها.</li>
+                <li><strong>توثيق الأدلة:</strong> أخذ لقطات شاشة (Screenshots) للمحادثات، الحسابات، وأرقام الهواتف المستخدمة.</li>
+                <li><strong>الإبلاغ الرسمي:</strong> تقديم بلاغ فوراً عبر تطبيق "كلنا أمن" أو الجهات المختصة لمكافحة الجرائم المعلوماتية.</li>
+                <li><strong>تأمين الحسابات:</strong> تشديد إعدادات الخصوصية للحسابات وإغلاق نطاق التواصل للعامة.</li>
+            </ol>
+            <p class="case-image"><img src="images/blackmail.jpeg"  width="500" alt="شكل هاتف"></p>
+        </details>
+    </section>
+</main>
+<hr>
+<footer>
+    <table>
+        <tr>
+            <td class="text-center" style="width: 33%;">
+                <h3>لماذا سفير الأمان؟</h3>
+                <p>منصة توفر لك الحماية والمعرفة من قبل مختصين في مجال الأمن السيبراني والجرائم الإلكترونية</p>
+            </td>
+            <td class="text-center" style="width: 33%;">
+                <h3>تواصل مع الدعم</h3>
+                <a href="support.html">من هنا</a>
+            </td>
+
+            <td class="text-center" style="width: 33%;">
+                <h3>حساباتنا</h3>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/linkedin.png" width="30" height="30" alt="أيقونةلينكد ان">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/x.png" width="30" height="30" alt="أيقونة منصة اكس">
+                </div>
+
+                <div class="social-item">
+                    <span>secamba@</span>
+                    <img src="images/insta.png" width="30" height="30" alt="أيقونة انستغرام">
+                </div>
+            </td>
+        </tr>
+    </table>
+    <p class="text-center">سفير الأمان. جميع الحقوق محفوظة 2026 &copy;</p>
+</footer>
+<script>
+    function myNotice(element) {
+        if (element.open) {
+            alert("⚠️ تذكر: حافظ على هدوئك، ولا تقم بمسح أي محادثات أو صور، فهي أدلة هامة لبلاغك!");
+        }
+    }
+</script>
+</body>
+</html>

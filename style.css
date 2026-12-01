@@ -1,0 +1,227 @@
+body {
+    background-color: #eef6ff;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #102a43;
+}
+
+h1, h2, h3, p, a, span, button{
+    font-family: inherit;
+}
+
+img {
+    max-width: 100%;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+}
+
+.text-right { text-align: right; }
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+
+.case-image {
+    margin-top: -10px;
+}
+
+.valign-top {
+    vertical-align: top;
+}
+
+.valign-middle {
+    vertical-align: middle;
+}
+
+/*هيدر*/
+header nav {
+    background-color: #07226e;
+    padding: 12px 0;
+    width: 100%;
+}
+
+header nav table {
+    width: 100%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+header nav td{
+    vertical-align: middle;
+}
+
+header nav img {
+    vertical-align: middle;
+}
+
+header nav h2 {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 26px;
+    color: #ffffff;
+    vertical-align: middle;
+}
+
+header nav a {
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 10px;
+}
+
+header nav a:hover {
+    color: #bfdbfe;
+}
+
+header nav span {
+    color: #ffffff;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+header nav button {
+    background-color: #bfdbfe;
+    color: #07226e;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/*الافتار وتسجيل الخروج*/
+.avatar-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#logoutBtn {
+    display: none;
+    position: absolute;
+    top: 80%;
+    right: 0;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.avatar-container:hover #logoutBtn {
+    display: block;
+}
+
+/*فوتر*/
+footer {
+    background-color: #07226e;
+    padding: 40px 0 20px 0;
+    color: #ffffff;
+}
+
+footer table{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+footer td {
+    vertical-align: top;
+}
+
+footer h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+footer p,
+footer a,
+footer span {
+    color: #e0e7ff;
+    font-size: 18px;
+}
+
+footer a:hover {
+    color: #bfdbfe;
+}
+
+.social-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 10px 0;
+}
+
+/* ريسبونسف ديزاين لشاشة الايباد */
+@media screen and (max-width: 1025px) {
+
+    header nav {
+        padding: 12px 10px;
+    }
+
+    header nav table {
+        width: 100%;
+    }
+
+    header nav td {
+        padding: 8px 5px;
+    }
+
+    header nav h2 {
+        font-size: 22px;
+    }
+
+    header nav a {
+        font-size: 15px;
+        margin: 15px 15px;
+    }
+
+    header nav span {
+        font-size: 15px;
+    }
+
+    header nav button {
+        padding: 7px 10px;
+    }
+
+    .avatar {
+        width: 40px;
+        height: 40px;
+    }
+
+    footer {
+        padding: 30px 12px 15px;
+    }
+
+    footer table {
+        display: block;
+        width: 100%;
+    }
+
+    footer h3 {
+        font-size: 19px;
+    }
+
+    footer p,
+    footer a,
+    footer span {
+        font-size: 16px;
+    }
+}
